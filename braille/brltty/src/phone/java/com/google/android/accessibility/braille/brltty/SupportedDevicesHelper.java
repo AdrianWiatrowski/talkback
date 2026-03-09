@@ -181,6 +181,30 @@ public class SupportedDevicesHelper {
                 .add("ScrollRight", R.string.key_BP_ScrollRight)
                 .build(),
             Pattern.compile("EL12-")));
+    
+    // BraillePen 24 HID braille display
+    l.add(
+        new NameRegexSupportedDevice(
+            "hid",
+            true,
+            new KeyNameMapBuilder()
+                .dots8()
+                .routing()
+                .add("Space", R.string.key_Space)
+                .add("PanLeft", R.string.key_pan_left)
+                .add("PanRight", R.string.key_pan_right)
+    
+                // joystick navigation
+                .add("JoystickUp", R.string.key_JoystickUp)
+                .add("JoystickDown", R.string.key_JoystickDown)
+                .add("JoystickLeft", R.string.key_JoystickLeft)
+                .add("JoystickRight", R.string.key_JoystickRight)
+                .add("JoystickEnter", R.string.key_JoystickCenter)
+    
+                .add("RockerUp", R.string.key_rocker_up)
+                .add("RockerDown", R.string.key_rocker_down)
+                .build(),
+            Pattern.compile("BP24-")));
 
     // Esys
     l.add(
